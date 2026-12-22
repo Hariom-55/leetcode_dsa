@@ -90,6 +90,7 @@ DAILY LEETCODE PROBLEM SOLUTION
 | [0234-palindrome-linked-list](https://github.com/Hariom-55/leetcode_dsa/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Hariom-55/leetcode_dsa/tree/master/0287-find-the-duplicate-number) |
 | [0567-permutation-in-string](https://github.com/Hariom-55/leetcode_dsa/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/Hariom-55/leetcode_dsa/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Hariom-55/leetcode_dsa/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hariom-55/leetcode_dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Hariom-55/leetcode_dsa/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -199,6 +200,7 @@ DAILY LEETCODE PROBLEM SOLUTION
 | [0567-permutation-in-string](https://github.com/Hariom-55/leetcode_dsa/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Hariom-55/leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0752-open-the-lock](https://github.com/Hariom-55/leetcode_dsa/tree/master/0752-open-the-lock) |
+| [0844-backspace-string-compare](https://github.com/Hariom-55/leetcode_dsa/tree/master/0844-backspace-string-compare) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Hariom-55/leetcode_dsa/tree/master/0953-verifying-an-alien-dictionary) |
 | [0981-time-based-key-value-store](https://github.com/Hariom-55/leetcode_dsa/tree/master/0981-time-based-key-value-store) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Hariom-55/leetcode_dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -307,6 +309,7 @@ DAILY LEETCODE PROBLEM SOLUTION
 | [0234-palindrome-linked-list](https://github.com/Hariom-55/leetcode_dsa/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/Hariom-55/leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Hariom-55/leetcode_dsa/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Hariom-55/leetcode_dsa/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/Hariom-55/leetcode_dsa/tree/master/0853-car-fleet) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Hariom-55/leetcode_dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Hariom-55/leetcode_dsa/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -460,4 +463,8 @@ DAILY LEETCODE PROBLEM SOLUTION
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/Hariom-55/leetcode_dsa/tree/master/0752-open-the-lock) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Hariom-55/leetcode_dsa/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
